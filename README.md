@@ -1,36 +1,71 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# CryptoFeeCalc Frontend (Next.js)
+
+Crypto fee calculator web application built with Next.js 16, React 19, and TypeScript.
+
+## Tech Stack
+
+- **Framework**: Next.js 16.1.5 (App Router)
+- **UI Library**: React 19.2.3
+- **Language**: TypeScript 5.x
+- **Styling**: TailwindCSS v4
+- **Package Manager**: npm
+
+## Features
+
+- Real-time crypto transfer fee estimation
+- TRON (TRX) network support
+- Bandwidth cost calculation
+- Account creation fee estimation
+- Modern, responsive UI
 
 ## Getting Started
 
-First, run the development server:
+Install dependencies:
+
+```bash
+npm install
+```
+
+Run the development server:
 
 ```bash
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open [http://localhost:3000](http://localhost:3000) in your browser.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Project Structure
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+```
+cryptofeecalc-front-next/
+├── app/              # Next.js App Router pages
+│   ├── layout.tsx    # Root layout
+│   ├── page.tsx      # Home page
+│   └── globals.css   # Global styles with TailwindCSS
+├── components/       # React components (to be added)
+├── lib/              # Utilities and API client (to be added)
+├── public/           # Static assets
+└── types/            # TypeScript types (to be added)
+```
 
-## Learn More
+## Development
 
-To learn more about Next.js, take a look at the following resources:
+This is a rewrite of the original Nuxt 3 version, migrating to Next.js for:
+- Better performance with React Server Components
+- Improved developer experience
+- Modern tooling and ecosystem
+- Easier deployment to Cloudflare Pages
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## Branch Structure
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+- `main` - Production-ready code
+- `dev` - Development branch
+- `feature/*` - Feature branches
 
-## Deploy on Vercel
+## API Integration
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+Backend API: [cryptofeecalc-api](https://github.com/ur5fot/cryptofeecalc-api)
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+## License
+
+MIT
